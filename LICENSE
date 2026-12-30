@@ -1,0 +1,58 @@
+AETHER END-USER LICENSE AGREEMENT
+
+Copyright © 2026 Tommy Eriksen. All rights reserved.
+
+Please read this agreement carefully before installing Aether.
+
+
+1. LICENSE GRANT
+
+Tommy Eriksen grants you a personal, non-exclusive, non-transferable,
+revocable license to install and use the compiled Aether application on
+computers that you own or control.
+
+
+2. PROPRIETARY SOFTWARE
+
+Aether's own source code is proprietary and closed-source. Except as
+allowed by applicable law, you may not copy (other than for backup),
+modify, adapt, translate, redistribute, publish, sell, rent, lease,
+sublicense, or reverse engineer, decompile, or disassemble Aether, and
+you may not create derivative works of Aether.
+
+This restriction does not apply to reverse engineering that is done
+solely for debugging modifications to the libraries licensed under the
+GNU Lesser General Public License that are dynamically linked with
+Aether (lib\libmpv-2.dll and lib\libmpv-wrapper.dll). You may also
+replace those dynamically linked library files with modified versions,
+as the GNU Lesser General Public License permits.
+
+
+3. THIRD-PARTY COMPONENTS
+
+Aether includes third-party open-source components, including libraries
+licensed under the GNU Lesser General Public License version 2.1 and
+the Mozilla Public License 2.0. Those components are governed by their
+own licenses, which are listed in THIRD-PARTY-NOTICES.txt, installed in
+the Aether folder. Nothing in this agreement limits any rights those
+licenses give you.
+
+
+4. OWNERSHIP
+
+Aether is licensed, not sold. Tommy Eriksen keeps all rights, title,
+and interest in Aether that are not expressly granted to you.
+
+
+5. NO WARRANTY
+
+AETHER IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH AETHER OR THE USE
+OR OTHER DEALINGS IN AETHER.
+
+
+By installing or using Aether, you agree to this agreement.
