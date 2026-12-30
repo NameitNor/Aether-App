@@ -8,6 +8,12 @@
 
 Aether is a desktop media player for Windows. It pairs the playback engine of [mpv](https://mpv.io/) with a clean, dark interface, and is built with [Tauri 2](https://tauri.app/), Rust, and [Svelte](https://svelte.dev/).
 
+## Download
+
+Get **[Aether 1.0.0](https://github.com/Tommy-Eriksen-87/Aether-App/releases/tag/v1.0.0)** for 64-bit Windows, or browse all versions on the [Releases](https://github.com/Tommy-Eriksen-87/Aether-App/releases) page. The release page includes the installer's SHA-256 checksum.
+
+Because the installer is not code-signed yet, Windows SmartScreen may show "Windows protected your PC". If you downloaded it from Aether's release page, click **More info → Run anyway**.
+
 ## Highlights
 
 - **High-fidelity playback** powered by mpv, with hardware decoding, high-quality scalers, and interpolation.
